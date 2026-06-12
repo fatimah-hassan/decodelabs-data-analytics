@@ -1,0 +1,16 @@
+Change_ID,Description,Impact,Status
+CR001,Imputed Age using Median,Preserved 60 records,Resolved
+CR002,Imputed Amount using Median,Preserved 12 records,Resolved
+CR003,Imputed Category using Mode,Preserved 8 records,Resolved
+CR004,Imputed City using Mode,Preserved 13 records,Resolved
+CR005,Imputed Status using Mode,Preserved 23 records,Resolved
+CR006,Imputed Email with placeholder,Preserved 17 records,Resolved
+CR007,"Fixed invalid Ratings, imputed with Median",Cleaned 84 records,Resolved
+CR008,Dropped rows with missing Purchase_Date,Removed 3 rows,Resolved
+CR009,Removed duplicate rows,Eliminated 5 duplicates,Resolved
+CR010,Standardized dates to YYYY-MM-DD,All dates ISO 8601,Resolved
+CR011,Proper Case on Customer_Name,97 records fixed,Resolved
+CR012,Standardized Category,4 clean categories,Resolved
+CR013,Standardized City names,All variants unified,Resolved
+CR014,Standardized Status,Title Case applied,Resolved
+CR015,2 decimal places on Amount,Numeric precision set,Resolved
